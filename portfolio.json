@@ -1,0 +1,20 @@
+{
+  "name": "Faijas Thacharakkal",
+  "title": "I build small, useful web tools",
+  "about": "I make free tools for small businesses and everyday life: calculators, generators, trackers and learning games. Everything here runs in the browser, works on phones, and keeps your data on your device.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/itsmefaijas" }
+  ],
+  "skills": ["JavaScript", "HTML", "CSS", "Node.js", "Accessibility", "PWAs", "Canvas", "GitHub Actions"],
+  "projects": [
+    { "name": "Gulf Gratuity Calculator", "text": "End-of-service gratuity for the UAE and Oman, in English and Arabic.", "url": "https://github.com/itsmefaijas/gulf-gratuity-calculator", "tags": ["business", "gulf"] },
+    { "name": "Quotation Maker", "text": "Make a clean quotation with VAT and print it as a PDF.", "url": "https://github.com/itsmefaijas/quotation-maker", "tags": ["business"] },
+    { "name": "PDF Toolkit", "text": "Merge, split, rotate and reorder PDFs in the browser.", "url": "https://github.com/itsmefaijas/pdf-toolkit", "tags": ["media"] },
+    { "name": "Manglish to Malayalam", "text": "Type Malayalam with English letters and get Malayalam script.", "url": "https://github.com/itsmefaijas/manglish-to-malayalam", "tags": ["language"] },
+    { "name": "Pathfinding Visualizer", "text": "Watch five search algorithms, including Dijkstra and A*, find a path on a grid you draw.", "url": "https://github.com/itsmefaijas/pathfinding-visualizer", "tags": ["learning"] },
+    { "name": "Dhow Runner", "text": "A small original canvas game: sail between the rocks and collect pearls.", "url": "https://github.com/itsmefaijas/dhow-runner", "tags": ["games"] }
+  ],
+  "experience": [
+    { "when": "2026", "what": "100 open-source web tools", "where": "GitHub", "text": "Built, tested and documented 100 small projects, each with its own repository and live demo." }
+  ]
+}
