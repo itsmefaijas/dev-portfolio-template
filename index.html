@@ -14,9 +14,11 @@
 </head>
 <body>
 <main>
-  <div class="bar"><button type="button" id="theme" aria-pressed="false">Dark mode</button><button type="button" id="print">Print / save as PDF</button></div>
+  <div class="bar"><button type="button" id="theme" aria-pressed="false">Dark mode</button><button type="button" id="print">Print / save as PDF</button><button type="button" id="editB" aria-expanded="false">Edit this page</button></div>
+  <section id="editor" class="card editor" hidden><h2>Edit your portfolio</h2><p class="note">Change the text below and the page updates as you type. When you are happy, download the file and replace <code>portfolio.json</code> in your copy of this repository. Nothing here is saved online.</p><textarea id="json" rows="16" spellcheck="false" aria-label="portfolio.json"></textarea><p id="jmsg" class="note" aria-live="polite"></p><div class="row"><button class="primary" type="button" id="dlJson">Download portfolio.json</button><button type="button" id="addProj">Add a project</button><button type="button" id="resetJson">Start again</button></div></section>
   <div id="errors" hidden role="alert"></div>
   <div id="app" aria-live="polite"><p>Loading…</p></div>
+  <a href="#" class="top-link" id="toTop" hidden>↑ Back to top</a>
 </main>
 <footer class="note">Made with <a href="https://github.com/itsmefaijas/dev-portfolio-template">dev-portfolio-template</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="render.js"></script><script src="app.js"></script>

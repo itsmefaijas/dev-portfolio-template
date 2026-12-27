@@ -3,18 +3,165 @@
   "title": "I build small, useful web tools",
   "about": "I make free tools for small businesses and everyday life: calculators, generators, trackers and learning games. Everything here runs in the browser, works on phones, and keeps your data on your device.",
   "links": [
-    { "label": "GitHub", "url": "https://github.com/itsmefaijas" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/itsmefaijas"
+    }
   ],
-  "skills": ["JavaScript", "HTML", "CSS", "Node.js", "Accessibility", "PWAs", "Canvas", "GitHub Actions"],
+  "skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Node.js",
+    "Accessibility",
+    "PWAs",
+    "Canvas",
+    "GitHub Actions"
+  ],
   "projects": [
-    { "name": "Gulf Gratuity Calculator", "text": "End-of-service gratuity for the UAE and Oman, in English and Arabic.", "url": "https://github.com/itsmefaijas/gulf-gratuity-calculator", "tags": ["business", "gulf"] },
-    { "name": "Quotation Maker", "text": "Make a clean quotation with VAT and print it as a PDF.", "url": "https://github.com/itsmefaijas/quotation-maker", "tags": ["business"] },
-    { "name": "PDF Toolkit", "text": "Merge, split, rotate and reorder PDFs in the browser.", "url": "https://github.com/itsmefaijas/pdf-toolkit", "tags": ["media"] },
-    { "name": "Manglish to Malayalam", "text": "Type Malayalam with English letters and get Malayalam script.", "url": "https://github.com/itsmefaijas/manglish-to-malayalam", "tags": ["language"] },
-    { "name": "Pathfinding Visualizer", "text": "Watch five search algorithms, including Dijkstra and A*, find a path on a grid you draw.", "url": "https://github.com/itsmefaijas/pathfinding-visualizer", "tags": ["learning"] },
-    { "name": "Dhow Runner", "text": "A small original canvas game: sail between the rocks and collect pearls.", "url": "https://github.com/itsmefaijas/dhow-runner", "tags": ["games"] }
+    {
+      "name": "Gulf Gratuity Calculator",
+      "text": "End-of-service gratuity for the UAE and Oman, in English and Arabic.",
+      "url": "https://github.com/itsmefaijas/gulf-gratuity-calculator",
+      "tags": [
+        "business",
+        "gulf"
+      ],
+      "year": 2026,
+      "demo": "https://itsmefaijas.github.io/gulf-gratuity-calculator/",
+      "featured": true
+    },
+    {
+      "name": "Quotation Maker",
+      "text": "Make a clean quotation with VAT and print it as a PDF.",
+      "url": "https://github.com/itsmefaijas/quotation-maker",
+      "tags": [
+        "business"
+      ],
+      "year": 2026,
+      "demo": "https://itsmefaijas.github.io/quotation-maker/"
+    },
+    {
+      "name": "PDF Toolkit",
+      "text": "Merge, split, rotate and reorder PDFs in the browser.",
+      "url": "https://github.com/itsmefaijas/pdf-toolkit",
+      "tags": [
+        "media"
+      ],
+      "year": 2026,
+      "demo": "https://itsmefaijas.github.io/pdf-toolkit/",
+      "featured": true
+    },
+    {
+      "name": "Manglish to Malayalam",
+      "text": "Type Malayalam with English letters and get Malayalam script.",
+      "url": "https://github.com/itsmefaijas/manglish-to-malayalam",
+      "tags": [
+        "language"
+      ],
+      "year": 2026,
+      "demo": "https://itsmefaijas.github.io/manglish-to-malayalam/"
+    },
+    {
+      "name": "Pathfinding Visualizer",
+      "text": "Watch five search algorithms, including Dijkstra and A*, find a path on a grid you draw.",
+      "url": "https://github.com/itsmefaijas/pathfinding-visualizer",
+      "tags": [
+        "learning"
+      ],
+      "year": 2026,
+      "demo": "https://itsmefaijas.github.io/pathfinding-visualizer/"
+    },
+    {
+      "name": "Dhow Runner",
+      "text": "A small original canvas game: sail between the rocks and collect pearls.",
+      "url": "https://github.com/itsmefaijas/dhow-runner",
+      "tags": [
+        "games"
+      ],
+      "year": 2026,
+      "demo": "https://itsmefaijas.github.io/dhow-runner/"
+    },
+    {
+      "name": "Budget Planner",
+      "text": "Plan the month in OMR or any currency, with bills, a daily safe-to-spend amount and bank statement import.",
+      "url": "https://github.com/itsmefaijas/budget-planner",
+      "demo": "https://itsmefaijas.github.io/budget-planner/",
+      "tags": [
+        "business",
+        "gulf"
+      ],
+      "year": 2026
+    },
+    {
+      "name": "World Meeting Planner",
+      "text": "Find a meeting time across 60 cities, with each country's real weekend.",
+      "url": "https://github.com/itsmefaijas/world-meeting-planner",
+      "demo": "https://itsmefaijas.github.io/world-meeting-planner/",
+      "tags": [
+        "gulf",
+        "productivity"
+      ],
+      "year": 2026
+    },
+    {
+      "name": "Habit Tracker",
+      "text": "Streaks, count and quit habits, a month calendar and badges, all offline.",
+      "url": "https://github.com/itsmefaijas/habit-tracker",
+      "demo": "https://itsmefaijas.github.io/habit-tracker/",
+      "tags": [
+        "productivity"
+      ],
+      "year": 2026
+    },
+    {
+      "name": "Kanban Offline",
+      "text": "A private task board with checklists, quick add, limits and undo.",
+      "url": "https://github.com/itsmefaijas/kanban-offline",
+      "demo": "https://itsmefaijas.github.io/kanban-offline/",
+      "tags": [
+        "productivity"
+      ],
+      "year": 2026
+    }
   ],
   "experience": [
-    { "when": "2026", "what": "100 open-source web tools", "where": "GitHub", "text": "Built, tested and documented 100 small projects, each with its own repository and live demo." }
+    {
+      "when": "2026",
+      "what": "100 open-source web tools",
+      "where": "GitHub",
+      "text": "Built, tested and documented 100 small projects, each with its own repository and live demo."
+    }
+  ],
+  "stats": [
+    {
+      "value": "100",
+      "label": "open-source projects"
+    },
+    {
+      "value": "100",
+      "label": "live demos"
+    },
+    {
+      "value": "0",
+      "label": "sign-ups needed"
+    }
+  ],
+  "services": [
+    {
+      "icon": "🧮",
+      "name": "Business calculators",
+      "text": "Gratuity, VAT, profit margin, break-even, loans and payroll helpers for small shops and teams."
+    },
+    {
+      "icon": "📚",
+      "name": "Learning tools",
+      "text": "Alphabet trainers, flashcards, quizzes and visualisers for Malayalam, Arabic and computer science."
+    },
+    {
+      "icon": "🛠️",
+      "name": "Developer utilities",
+      "text": "JSON, regex, cron, JWT, CSS and Git helpers that run entirely in the browser."
+    }
   ]
 }
