@@ -84,7 +84,7 @@
     },
     {
       "name": "Budget Planner",
-      "text": "Plan the month in OMR or any currency, with bills, a daily safe-to-spend amount and bank statement import.",
+      "text": "Plan the month in RO or any currency, with bills, a daily safe-to-spend amount and bank statement import.",
       "url": "https://github.com/itsmefaijas/budget-planner",
       "demo": "https://itsmefaijas.github.io/budget-planner/",
       "tags": [
