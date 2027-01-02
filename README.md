@@ -54,4 +54,4 @@ Serve the folder (for example `npx serve`) so `portfolio.json` can load. Tests: 
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
